@@ -1,0 +1,15 @@
+
+# macOS metadata
+.DS_Store
+
+# macOS system files
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+
+# Application binaries
+*.dmg
+*.app
+*.zip
